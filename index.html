@@ -78,12 +78,10 @@
   .btn:hover { box-shadow: 0 4px 14px rgba(61, 47, 42, .16); }
 
   /* Шапка */
-  /* Шапка — ровный сливочный фон, без фото и узора */
   .site-header {
-    background: var(--cream-alt);
-    border-bottom: 2px dashed var(--line);
+    position: absolute; inset: 0 0 auto; z-index: 5;
+    background: transparent;
   }
-  .site-header { position: relative; z-index: 5; }
   .site-header .wrap {
     position: relative;
     display: flex; align-items: center; justify-content: space-between; gap: 16px;
@@ -111,9 +109,9 @@
   /* Первый экран на всю высоту окна: фото с пряжей фоном, слева сливочная вуаль для читаемости текста */
   .hero {
     position: relative; overflow: hidden;
-    min-height: calc(100svh - 64px);
+    min-height: 100svh;
     display: flex; align-items: center;
-    padding: clamp(48px, 8vw, 96px) 0;
+    padding: clamp(86px, 8vw, 96px) 0 clamp(48px, 8vw, 96px);
   }
   .hero-bg {
     position: absolute; inset: 0; z-index: 0;
